@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Beautiful wallpaper collection with categories, tags, search, and lightbox." />
+  <title>Wallpaper Gallery</title>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Wallpaper Gallery</h1>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+    </div>
+
+    <div class="controls">
+      <div class="control-group">
+        <input id="searchInput" type="search" placeholder="Search wallpapers (title or tags)…" aria-label="Search wallpapers" />
+      </div>
+
+      <div class="control-group">
+        <label for="categorySelect" class="visually-hidden">Category</label>
+        <select id="categorySelect">
+          <option value="">All Categories</option>
+        </select>
+      </div>
+
+      <div class="control-group tags-group">
+        <button id="tagsToggle" class="btn" type="button" aria-expanded="false" aria-controls="tagsPanel">Tags ▾</button>
+        <div id="tagsPanel" class="tags-panel" hidden>
+          <div class="tags-list" id="tagsList"></div>
+          <div class="tags-actions">
+            <button id="tagsClear" class="btn btn-secondary" type="button">Clear</button>
+            <button id="tagsApply" class="btn" type="button">Apply</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label for="sortSelect" class="visually-hidden">Sort</label>
+        <select id="sortSelect">
+          <option value="relevance">Sort: Relevance</option>
+          <option value="title">Sort: Title (A→Z)</option>
+          <option value="random">Sort: Random</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <button id="resetBtn" class="btn btn-secondary" type="button">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="statsBar" class="stats-bar" aria-live="polite"></section>
+
+    <section id="gallery" class="gallery" aria-label="Wallpaper gallery">
+      <!-- Cards will be injected by JS -->
+    </section>
+  </main>
+
+  <template id="cardTemplate">
+    <article class="card">
+      <a class="card-link" href="#" draggable="false">
+        <div class="thumb">
+          <img alt="" loading="lazy" />
+        </div>
+        <div class="meta">
+          <h3 class="title"></h3>
+          <div class="badges"></div>
+        </div>
+      </a>
+    </article>
+  </template>
+
+  <div id="lightbox" class="lightbox" hidden aria-hidden="true" aria-label="Image viewer" role="dialog">
+    <button class="lightbox-close icon-btn" id="lightboxClose" aria-label="Close">✕</button>
+    <button class="lightbox-nav icon-btn" id="lightboxPrev" aria-label="Previous">◀</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" alt="Wallpaper preview" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav icon-btn" id="lightboxNext" aria-label="Next">▶</button>
+    <div class="lightbox-actions">
+      <a id="lightboxOpen" class="btn" href="#" target="_blank" rel="noopener">Open Original</a>
+      <a id="lightboxDownload" class="btn btn-secondary" href="#" download>Download</a>
+      <button id="lightboxCopy" class="btn btn-secondary" type="button">Copy URL</button>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="noscript">This gallery requires JavaScript to load and filter wallpapers.</p>
+  </noscript>
+
+  <script type="module" src="gallery.js"></script>
+</body>
+</html>

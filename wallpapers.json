@@ -1,0 +1,82 @@
+[
+  {
+    "id": "starry-mountain-night",
+    "title": "Starry Mountain Night",
+    "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=60",
+    "category": "Nature",
+    "tags": ["night", "stars", "mountain", "sky"],
+    "author": "Photo by Nathan Anderson on Unsplash",
+    "source": "https://unsplash.com/photos/C9t94JC4_L8"
+  },
+  {
+    "id": "city-lights-rain",
+    "title": "City Lights in Rain",
+    "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=60",
+    "category": "City",
+    "tags": ["city", "night", "neon", "rain"],
+    "author": "Photo by Alessandro Bianchi on Unsplash",
+    "source": "https://unsplash.com/photos/VNbtK6m3XGY"
+  },
+  {
+    "id": "abstract-waves",
+    "title": "Abstract Color Waves",
+    "url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=60",
+    "category": "Abstract",
+    "tags": ["abstract", "gradient", "colorful"],
+    "author": "Photo by Pawel Czerwinski on Unsplash",
+    "source": "https://unsplash.com/photos/8uZPynIu-rQ"
+  },
+  {
+    "id": "space-nebula",
+    "title": "Cosmic Nebula",
+    "url": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1000&q=60",
+    "category": "Space",
+    "tags": ["space", "nebula", "stars", "galaxy"],
+    "author": "Photo by NASA on Unsplash",
+    "source": "https://unsplash.com/photos/N4DbvTUDhew"
+  },
+  {
+    "id": "minimal-desk",
+    "title": "Minimal Desk Setup",
+    "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=60",
+    "category": "Minimal",
+    "tags": ["minimal", "workspace", "desk"],
+    "author": "Photo by Domenico Loia on Unsplash",
+    "source": "https://unsplash.com/photos/hGV2TfOh0ns"
+  },
+  {
+    "id": "forest-mist",
+    "title": "Forest in the Mist",
+    "url": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=60",
+    "category": "Nature",
+    "tags": ["forest", "mist", "trees", "green"],
+    "author": "Photo by Kalen Emsley on Unsplash",
+    "source": "https://unsplash.com/photos/AKu1Byl3Y3w"
+  },
+  {
+    "id": "desert-dunes",
+    "title": "Desert Dunes",
+    "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=60",
+    "category": "Landscapes",
+    "tags": ["desert", "sand", "dunes", "sunset"],
+    "author": "Photo by Nathan Anderson on Unsplash",
+    "source": "https://unsplash.com/photos/C9t94JC4_L8"
+  },
+  {
+    "id": "cat-warm-light",
+    "title": "Cat in Warm Light",
+    "url": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=2400&q=80",
+    "thumbnail": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1000&q=60",
+    "category": "Animals",
+    "tags": ["cat", "animal", "cute", "pet"],
+    "author": "Photo by Erik-Jan Leusink on Unsplash",
+    "source": "https://unsplash.com/photos/_jo31aS6vUo"
+  }
+]
